@@ -1,0 +1,9 @@
+**.zip
+\.github*
+/libraries/stb-master/stb/.gitignore
+/libraries/stb-master/stb/.travis.yml
+/build/*
+/out/
+/.vs/
+**.bak
+/.specstory/.gitignore
